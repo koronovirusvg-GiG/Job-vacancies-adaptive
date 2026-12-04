@@ -1,0 +1,574 @@
+
+        body {
+            
+            font-family: Arial, sans-serif;
+            background-color: #f9fafb;
+            color: #111827;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        
+        .page-wrapper {
+            
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        
+        .header {
+            
+            height: 80px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            background-color: #ffffff;
+        }
+      
+        .header-menu {
+            display: flex;
+            gap: 30px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #4b5563;
+        }
+        .btn-publish {
+            background-color: #0066ff;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+        }
+
+        
+        .tg-banner {
+            border: 15px solid #000000;
+            height: 180px;
+            width: 100%;
+            background: linear-gradient(135deg, #a3e635 0%, #38bdf8 100%);
+            border-radius: 67px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        
+        .tg-banner-title {
+            display: flex;
+            font-size: 32px;
+            font-weight: 800;
+            text-align: center;
+            
+        }
+        .btn-tg {
+            display: flex;
+            background-color: #111827;
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            
+        }
+
+        
+        .main-content {
+            display: flex;
+            gap: 30px;
+            padding: 40px 20px;
+            
+        }
+
+        
+        .sidebar-filters {
+            width: 260px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            
+        }
+        .filter-section {
+            
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .filter-title {
+            display: flex;
+            font-size: 12px;
+            font-weight: 700;
+            color: #9ca3af;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .search-input {
+            display: flex;
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            background-color: #ffffff;
+            color: #9ca3af;
+            font-size: 14px;
+        }
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .filter-tag {
+            display: flex;
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: #9ca3af;
+        }
+        
+        .location-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            color: #111827;
+            padding: 4px 0;
+        }
+        .checkbox-mock {
+            display: flex;
+            width: 18px;
+            height: 18px;
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            background-color: #ffffff;
+        }
+        .price-inputs {
+            
+            display: flex;
+            gap: 10px;
+        }
+        .price-input {
+            display: flex;
+            width: 50%;
+            padding: 10px;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            background-color: #ffffff;
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        
+        .jobs-container {
+            
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-content: auto;
+        }
+
+        
+        .job-card {
+            display: flex;
+            height: 250px;
+            width: 250px; 
+            background-color: #ffffff;
+            
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            position: relative;
+            border: 1px solid #f3f4f6;
+            border-radius: 16px;
+            
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            
+            
+        }
+        
+        
+        .badge-new {
+            border: 1px solid #000000;
+            border-radius: 16px;
+            gap: 12px;
+            position: absolute;
+            right: -10px;
+            top: -10px;
+            height: 26px;
+            background-color: #0066ff;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: bold;
+            border-radius: 13px;
+            padding: 0 12px;
+            display: flex;
+            align-items: center;
+            transform: rotate(15deg);
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+
+        .job-company {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: #6b7280;
+        }
+        
+        
+        .job-title {
+            display: flex;
+            font-size: 18px;
+            font-weight: 700;
+            color: #111827;
+            line-height: 1.3;
+        }
+        .job-geo {
+            display: flex;
+            font-size: 13px;
+            color: #9ca3af;
+        }
+        .job-salary {
+            display: flex;
+            font-size: 16px;
+            font-weight: 700;
+            color: #111827;
+            margin-top: auto; 
+            padding-top: 10px;
+        }
+        .job-tags {
+            display: flex;
+            gap: 8px;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+
+        
+        .bottom-actions {
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: auto;
+        }
+        .btn-bottom-publish {
+            display: flex;
+            background-color: #0066ff;
+            color: #ffffff;
+            padding: 12px 24px;
+            border-radius: 24px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        
+        .bottom {
+            width: 100%;
+            justify-self: auto;
+            background: linear-gradient(#a3e635 0%, #38bdf8 100%);
+            border: 15px solid #000000;
+            border-radius: 67px;
+            display: flex;
+            flex-direction: column;
+            align-items: auto;
+            gap: 40px;
+            position: relative;
+            
+        }
+        .bottom-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            font-size: 16px;
+            font-weight: 500;
+            color: #111827;
+            
+        }
+        .bottom-logo-zone {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            
+        }
+        .bottom-logo {
+            display: flex;
+            font-size: 64px;
+            font-weight: 900;
+            color: #000000;
+            letter-spacing: -2px;
+        }
+        .bottom-copyright {
+            display: flex;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+       
+/* Адаптация сайта под мобильные устройства — iPhone 16 (393px) */
+@media (max-width: 430px) {
+
+    /* Общие настройки и защита от горизонтального скролла */
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+    .page-wrapper {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 16px;
+    }
+
+    svg {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Шапка сайта */
+    .header {
+        height: auto;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        padding: 16px 0;
+    }
+
+    .header > svg {
+        width: 212px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .header-menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .btn-publish {
+        justify-content: center;
+        align-items: center;
+        padding: 10px 20px;
+        font-size: 13px;
+        max-width: 100%;
+    }
+
+    /* Баннер Telegram */
+    .tg-banner {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-height: 180px;
+        padding: 20px 12px;
+        border: 8px solid #000000;
+        border-radius: 30px;
+        gap: 16px;
+        box-sizing: border-box;
+    }
+
+    .tg-banner-title {
+        font-size: 24px;
+        line-height: 1.3;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .btn-tg {
+        max-width: 100%;
+        justify-content: center;
+        padding: 11px 20px;
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /* Основной контент */
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 24px;
+        padding: 24px 0;
+    }
+
+    /* Фильтры */
+    .sidebar-filters {
+        width: 100%;
+        max-width: 100%;
+        gap: 20px;
+    }
+
+    .filter-section {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .search-input {
+        width: 100%;
+        min-width: 0;
+        padding: 12px;
+    }
+
+    .filter-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .filter-tag {
+        max-width: 100%;
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .location-item {
+        width: 100%;
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .price-inputs {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .price-input {
+        width: auto;
+        min-width: 0;
+        flex: 1;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    /* Карточки вакансий — одна колонка */
+    .jobs-container {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        width: 100%;
+        gap: 16px;
+    }
+
+    .job-card {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-height: 210px;
+        padding: 16px;
+        border-radius: 12px;
+        gap: 12px;
+    }
+
+    .job-company {
+        font-size: 12px;
+    }
+
+    .job-title {
+        font-size: 17px;
+        line-height: 1.3;
+    }
+
+    .job-geo {
+        font-size: 12px;
+    }
+
+    .job-salary {
+        font-size: 16px;
+        padding-top: 8px;
+    }
+
+    .job-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    /* Бейдж новой вакансии */
+    .badge-new {
+        right: 6px;
+        top: 6px;
+        max-width: calc(100% - 12px);
+        transform: rotate(0deg);
+        font-size: 10px;
+    }
+
+    /* Нижняя кнопка */
+    .bottom-actions {
+        width: 100%;
+        padding: 16px 0;
+        justify-content: center;
+    }
+
+    .btn-bottom-publish {
+        justify-content: center;
+        max-width: 100%;
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
+    /* Нижний баннер / футер */
+    .bottom {
+        width: 100%;
+        max-width: 100%;
+        border: 8px solid #000000;
+        border-radius: 30px;
+        padding: 24px 12px;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .bottom-links {
+        width: 100%;
+        align-items: center;
+        gap: 12px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .bottom-logo-zone {
+        width: 100%;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .bottom-logo {
+        max-width: 100%;
+        font-size: 40px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+
+    .bottom-copyright {
+        font-size: 11px;
+        text-align: center;
+    }
+}
